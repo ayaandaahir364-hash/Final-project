@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Shop | Best Coffee in Town</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <a href="#" class="logo"> <i class="fas fa-mug-hot"></i> Coffee </a>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="icons">
+        <div class="fas fa-shopping-cart" id="cart-btn"></div>
+        <div class="fas fa-user" id="user-btn"></div>
+        <div class="fas fa-bars" id="menu-btn"></div>
+      </div>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-items-container">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <div class="fas fa-times" id="close-cart-btn"></div>
+      </div>
+      <div id="cart-list">
+        <!-- Cart items will be injected here -->
+      </div>
+      <div class="cart-total">
+        <h3>Total: $<span id="total-price">0.00</span></h3>
+      </div>
+      <div class="cart-form">
+        <h3>Checkout</h3>
+        <form id="checkout-form">
+          <div class="inputBox">
+            <span class="fas fa-user"></span>
+            <input type="text" id="cart-name" placeholder="your name" />
+          </div>
+          <div class="inputBox">
+            <span class="fas fa-envelope"></span>
+            <input type="email" id="cart-email" placeholder="your email" />
+          </div>
+          <input type="submit" value="checkout now" class="btn" />
+        </form>
+      </div>
+    </div>
+
+    <!-- Orders Sidebar -->
+    <div class="orders-container">
+      <div class="orders-header">
+        <h3>My Orders</h3>
+        <div class="fas fa-times" id="close-orders-btn"></div>
+      </div>
+      <div id="orders-list">
+        <!-- Past orders will be injected here -->
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>Make your day great with our special coffee!</h3>
+        <p>
+          Welcome to our coffee paradise where every bean tells a story and
+          every cup sparks joy.
+        </p>
+        <a href="#menu" class="btn">Order Now</a>
+        <a href="#contact" class="btn secondary-btn">Contact Us</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h1 class="heading"><span>About</span> Us</h1>
+      <div class="row">
+        <div class="image">
+          <img
+            src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+            alt="About Us"
+          />
+        </div>
+        <div class="content">
+          <h3>What makes our coffee special?</h3>
+          <p>
+            We source the finest beans from around the world, roasting them to
+            perfection to bring out the unique flavors and aromas locked within.
+            Our baristas are passionate artisans who believe that coffee is more
+            than just a drink—it's an experience.
+          </p>
+          <p>
+            Whether you're looking for a quick pick-me-up or a place to relax
+            and unwind, our cozy atmosphere and friendly staff are here to
+            welcome you.
+          </p>
+          <a href="#" class="btn">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+      <h1 class="heading">Our <span>Menu</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            alt="Espresso"
+          />
+          <h3>Espresso</h3>
+          <div class="price">$3.50 <span>$4.50</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            alt="Cappuccino"
+          />
+          <h3>Cappuccino</h3>
+          <div class="price">$4.50 <span>$5.50</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+        <div class="box">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0187/0338/files/vanilla_latte_on_a_blue_plate.jpg?v=1616171556"
+            alt="Latte"
+          />
+          <h3>Vanilla Latte</h3>
+          <div class="price">$5.00 <span>$6.00</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+            alt="Mocha"
+          />
+          <h3>Choco Mocha</h3>
+          <div class="price">$5.50 <span>$6.50</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+        <div class="box">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMluotp8KHzaRx4NioCMsLJa-W5XltBai5Yw&s"
+            alt="Iced Coffee"
+          />
+          <h3>Iced Coffee</h3>
+          <div class="price">$4.00 <span>$5.00</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+        <div class="box">
+          <img
+            src="https://www.breville.com/content/breville/us/en/blog/coffee-and-espresso/americano-vs-drip-coffee/_jcr_content/root/container_741553154/container/image.coreimg.85.1024.jpeg/1718696975912/americano-vs-drip-coffee.jpeg"
+            alt="Americano"
+          />
+          <h3>Americano</h3>
+          <div class="price">$3.00 <span>$4.00</span></div>
+          <a href="#" class="btn">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="review" id="testimonials">
+      <h1 class="heading">Customer <span>Reviews</span></h1>
+      <div class="box-container">
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+            alt="quote"
+            class="user"
+          />
+          <h3>John Doe</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <p>
+            The coffee here is absolutely amazing! The atmosphere is perfect for
+            working or just relaxing with friends.
+          </p>
+        </div>
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+            alt="quote"
+            class="user"
+          />
+          <h3>Jane Smith</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>
+            Best latte I've ever had. Detailed flavors and excellent service.
+            Highly recommend the Vanilla Latte!
+          </p>
+        </div>
+        <div class="box">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+            alt="quote"
+            class="user"
+          />
+          <h3>Mike Ross</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>
+            A hidden gem in the city. The pastries are fresh and the coffee is
+            always brewed to perfection.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h1 class="heading"><span>Contact</span> Us</h1>
+      <div class="row">
+        <iframe
+          class="map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a23e28c1191%3A0x49f75d3281df052a!2s150%20Park%20Row%2C%20New%20York%2C%20NY%2010007!5e0!3m2!1sen!2sus!4v1644781741584!5m2!1sen!2sus"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+        <form action="">
+          <h3>Get in touch</h3>
+          <div class="inputBox">
+            <span class="fas fa-user"></span>
+            <input type="text" placeholder="name" />
+          </div>
+          <div class="inputBox">
+            <span class="fas fa-envelope"></span>
+            <input type="email" placeholder="email" />
+          </div>
+          <div class="inputBox">
+            <span class="fas fa-phone"></span>
+            <input type="number" placeholder="number" />
+          </div>
+          <input type="submit" value="contact now" class="btn" />
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+      <div class="share">
+        <a href="#" class="fab fa-facebook-f"></a>
+        <a href="#" class="fab fa-twitter"></a>
+        <a href="#" class="fab fa-instagram"></a>
+        <a href="#" class="fab fa-linkedin"></a>
+        <a href="#" class="fab fa-pinterest"></a>
+      </div>
+      <div class="links">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#menu">menu</a>
+        <a href="#testimonials">review</a>
+        <a href="#contact">contact</a>
+      </div>
+      <div class="credit">2026 &copy;Ayan daahir | all rights reserved</div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

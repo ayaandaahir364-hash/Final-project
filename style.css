@@ -1,0 +1,674 @@
+:root {
+    --main-color: #d3ad7f;
+    --black: #13131a;
+    --bg: #010103;
+    --border: .1rem solid rgba(255, 255, 255, .3);
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+}
+
+/* Common Styles */
+section {
+    padding: 2rem 7%;
+}
+
+.heading {
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    padding-bottom: 3.5rem;
+    font-size: 4rem;
+}
+
+.heading span {
+    color: var(--main-color);
+    text-transform: uppercase;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    color: #fff;
+    background: var(--main-color);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid var(--main-color);
+    color: #fff;
+    margin-left: 1rem;
+}
+
+.btn:hover {
+    letter-spacing: .2rem;
+}
+
+/* Header */
+.header {
+    background: var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 7%;
+    border-bottom: var(--border);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.header .logo {
+    font-size: 2.5rem;
+    font-weight: bolder;
+    color: #fff;
+}
+
+.header .logo i {
+    color: var(--main-color);
+}
+
+.header .navbar a {
+    margin: 0 1rem;
+    font-size: 1.6rem;
+    color: #fff;
+}
+
+.header .navbar a:hover {
+    color: var(--main-color);
+    border-bottom: .1rem solid var(--main-color);
+    padding-bottom: .5rem;
+}
+
+.header .icons div {
+    color: #fff;
+    cursor: pointer;
+    font-size: 2.5rem;
+    margin-left: 2rem;
+}
+
+.header .icons div:hover {
+    color: var(--main-color);
+}
+
+#menu-btn {
+    display: none;
+}
+
+/* Hero Section */
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(https://images.unsplash.com/photo-1447933601403-0c6688de566e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content {
+    max-width: 60rem;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 3rem;
+    border-radius: 10px;
+}
+
+.home .content h3 {
+    font-size: 6rem;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+}
+
+.home .content p {
+    font-size: 2rem;
+    font-weight: lighter;
+    line-height: 1.8;
+    padding: 1rem 0;
+    color: #eee;
+}
+
+/* About Section */
+.about .row {
+    display: flex;
+    align-items: center;
+    background: var(--black);
+    flex-wrap: wrap;
+}
+
+.about .row .image {
+    flex: 1 1 45rem;
+}
+
+.about .row .image img {
+    width: 100%;
+}
+
+.about .row .content {
+    flex: 1 1 45rem;
+    padding: 2rem;
+}
+
+.about .row .content h3 {
+    font-size: 3rem;
+    color: #fff;
+}
+
+.about .row .content p {
+    font-size: 1.6rem;
+    color: #ccc;
+    padding: 1rem 0;
+    line-height: 1.8;
+}
+
+/* Menu Section */
+.menu .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.menu .box-container .box {
+    padding: 5rem;
+    text-align: center;
+    border: var(--border);
+    background: var(--black);
+    cursor: pointer;
+}
+
+.menu .box-container .box:hover {
+    background: #fff;
+}
+
+.menu .box-container .box:hover>* {
+    color: var(--black);
+}
+
+.menu .box-container .box img {
+    height: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.menu .box-container .box h3 {
+    color: #fff;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+
+.menu .box-container .box .price {
+    color: #fff;
+    font-size: 2.5rem;
+    padding: .5rem 0;
+}
+
+.menu .box-container .box .price span {
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    font-weight: lighter;
+}
+
+/* Reviews */
+.review .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+
+.review .box-container .box {
+    border: var(--border);
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.review .box-container .box p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: #ccc;
+    padding: 2rem 0;
+}
+
+.review .box-container .box .user {
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review .box-container .box h3 {
+    padding: 1rem 0;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.review .box-container .box .stars i {
+    font-size: 1.5rem;
+    color: var(--main-color);
+}
+
+/* Contact */
+.contact .row {
+    display: flex;
+    background: var(--black);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.contact .row .map {
+    flex: 1 1 45rem;
+    width: 100%;
+    object-fit: cover;
+    height: 40rem;
+    /* Give map explicit height */
+    border: 0;
+}
+
+.contact .row form {
+    flex: 1 1 45rem;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.contact .row form h3 {
+    text-transform: uppercase;
+    font-size: 3.5rem;
+    color: #fff;
+}
+
+.contact .row form .inputBox {
+    display: flex;
+    align-items: center;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    background: var(--bg);
+    border: var(--border);
+}
+
+.contact .row form .inputBox span {
+    color: #fff;
+    font-size: 2rem;
+    padding-left: 2rem;
+}
+
+.contact .row form .inputBox input {
+    width: 100%;
+    padding: 2rem;
+    font-size: 1.7rem;
+    color: #fff;
+    text-transform: none;
+    background: none;
+}
+
+/* Footer */
+.footer {
+    background: var(--bg);
+    text-align: center;
+    border-top: var(--border);
+}
+
+.footer .share {
+    padding: 1rem 0;
+}
+
+.footer .share a {
+    height: 5rem;
+    width: 5rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    color: #fff;
+    border: var(--border);
+    margin: .3rem;
+    border-radius: 50%;
+}
+
+.footer .share a:hover {
+    background: var(--main-color);
+}
+
+.footer .links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    gap: 1rem;
+}
+
+.footer .links a {
+    padding: .7rem 2rem;
+    color: #fff;
+    border: var(--border);
+    font-size: 2rem;
+}
+
+.footer .links a:hover {
+    background: var(--main-color);
+}
+
+.footer .credit {
+    font-size: 2rem;
+    color: #fff;
+    font-weight: lighter;
+    padding: 1.5rem;
+}
+
+.footer .credit span {
+    color: var(--main-color);
+}
+
+/* Responsive Designs */
+@media (max-width: 991px) {
+    html {
+        font-size: 55%;
+    }
+
+    .header {
+        padding: 1.5rem 2rem;
+    }
+
+    section {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #menu-btn {
+        display: inline-block;
+    }
+
+    .header .navbar {
+        position: absolute;
+        top: 100%;
+        right: -100%;
+        background: #fff;
+        width: 30rem;
+        height: calc(100vh - 9.5rem);
+        display: flex;
+        /* Ensure flex for vertical stacking if needed, though block is fine inside */
+        flex-direction: column;
+        justify-content: flex-start;
+        border-bottom: none;
+        /* Changed from border-left */
+    }
+
+    .header .navbar.active {
+        right: 0;
+    }
+
+    .header .navbar a {
+        color: var(--black);
+        display: block;
+        margin: 1.5rem;
+        padding: 0.5rem;
+        font-size: 2rem;
+    }
+
+    .home {
+        background-position: left;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home .content h3 {
+        font-size: 4.5rem;
+    }
+
+    .home .content p {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+
+    .home .content h3 {
+        font-size: 3.5rem;
+    }
+}
+
+/* Shopping Cart */
+.cart-items-container {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 35rem;
+    background: #fff;
+    padding: 0 2rem;
+    z-index: 1001;
+    /* Above mobile menu */
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.cart-items-container.active {
+    right: 0;
+}
+
+.cart-items-container .cart-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    border-bottom: var(--border);
+}
+
+.cart-items-container .cart-header h3 {
+    font-size: 2.5rem;
+    color: var(--black);
+}
+
+.cart-items-container .cart-header .fa-times {
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--black);
+}
+
+.cart-items-container .cart-header .fa-times:hover {
+    color: var(--main-color);
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Space between content and remove button */
+    gap: 1.5rem;
+    margin: 2rem 0;
+    position: relative;
+}
+
+.cart-item .fa-times {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--black);
+}
+
+.cart-item .fa-times:hover {
+    color: var(--main-color);
+}
+
+.cart-item img {
+    height: 7rem;
+    width: 7rem;
+    /* Fixed width to prevent squishing */
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cart-item .content h3 {
+    font-size: 1.6rem;
+    /* Slightly smaller for cart */
+    color: var(--black);
+    padding-bottom: .5rem;
+}
+
+.cart-item .content .price {
+    font-size: 1.5rem;
+    color: var(--main-color);
+}
+
+.cart-total {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--black);
+    padding: 2rem 0;
+    border-top: var(--border);
+    margin-top: auto;
+    /* Push to bottom if flex container has space */
+}
+
+/* Cart Checkout Form */
+.cart-form {
+    padding: 2rem 0;
+    border-top: var(--border);
+}
+
+.cart-form h3 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--black);
+    margin-bottom: 1rem;
+}
+
+.cart-form .inputBox {
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+    background: #f7f7f7;
+    border: var(--border);
+    padding: 1rem;
+}
+
+.cart-form .inputBox span {
+    color: var(--black);
+    font-size: 1.5rem;
+    margin-right: 1rem;
+}
+
+.cart-form .inputBox input {
+    width: 100%;
+    background: none;
+    font-size: 1.5rem;
+    color: var(--black);
+    text-transform: none;
+}
+
+.cart-form .btn {
+    width: 100%;
+    text-align: center;
+}
+
+/* Orders Sidebar */
+.orders-container {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 35rem;
+    background: #fff;
+    padding: 0 2rem;
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.orders-container.active {
+    right: 0;
+}
+
+.orders-container .orders-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    border-bottom: var(--border);
+}
+
+.orders-container .orders-header h3 {
+    font-size: 2.5rem;
+    color: var(--black);
+}
+
+.orders-container .orders-header .fa-times {
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--black);
+}
+
+.orders-container .orders-header .fa-times:hover {
+    color: var(--main-color);
+}
+
+.order-box {
+    background: #f7f7f7;
+    border: var(--border);
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 5px;
+}
+
+.order-box .order-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: .5rem;
+}
+
+.order-box .order-header .date {
+    font-size: 1.4rem;
+    color: #666;
+}
+
+.order-box .order-header .total {
+    font-size: 1.6rem;
+    color: var(--main-color);
+    font-weight: bold;
+}
+
+.order-box .order-items h4 {
+    font-size: 1.4rem;
+    color: var(--black);
+    margin-bottom: .5rem;
+}
+
+.order-box .order-items ul {
+    list-style: none;
+}
+
+.order-box .order-items ul li {
+    font-size: 1.3rem;
+    color: #666;
+    padding: .2rem 0;
+}
